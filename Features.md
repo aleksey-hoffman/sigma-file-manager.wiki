@@ -108,18 +108,21 @@ Built-in archiver allows you to compress files into archives and extract existin
   - **Packing / unpacking:** 7z, XZ, BZIP2, GZIP, TAR, ZIP, WIM.
   - **Unpacking only:** AR, ARJ, CAB, CHM, CPIO, CramFS, DMG, EXT, FAT, GPT, HFS, IHEX, ISO, LZH, LZMA, MBR, MSI, NSIS, NTFS, QCOW2, RAR, RPM, SquashFS, UDF, UEFI, VDI, VHD, VMDK, WIM, XAR, Z.
 
-#### FEATURE #16 | QUICK VIEW
-
-This feature allows you to quickly open selected files in a preview window, rather than an external program (which usually takes longer). Quick view window can be opened with `Space` shortcut or from the context menu. Supported file types: images, videos, audio, PDF, most plain text formats.
-
-#### FEATURE #17 | AUTO UPDATES
+#### FEATURE #16 | AUTO UPDATES
 
 The app updates itself automatically. It will let you decide if and when you want to download and install an update.
 
+#### FEATURE #17 | COMMUNITY PARTICIPATION: unlike closed-sourced apps, you participate in the development of this app (request features, vote each features should be prioritized, participate in discussions, modify code of the app yourself).
 
-#### FEATURE #18 | CUSTOMIZABLE, WELL THOUGHT-OUT, MODERN DESIGN
+#### FEATURE #18 | QUICK VIEW
 
-This app is designed to pack lots of advanced features, without sacrificing customizable, minimalistic, modern design and usability. This idea propogates all the way to the smallest features of the app.
+This feature allows you to quickly open selected files in a preview window, rather than an external program (which usually takes longer). Quick view window can be opened with `Space` shortcut or from the context menu. Supported file types: images, videos, audio, PDF, most plain text formats.
+
+#### FEATURE #19 | CUSTOMIZABLE, WELL THOUGHT-OUT, MODERN DESIGN
+
+This app implements my custom, modern, beautiful, minimalistic, customizable, design system called "Infusive design".
+
+The app is designed to pack lots of advanced features, without sacrificing customizable, minimalistic, modern design and usability. This idea propagates all the way to the smallest features of the app:
 
 - A lot of features are accessible in just 1-2 clicks or with shortcuts.
 - You can quickly scale the whole interface, making all elements smaller or bigger with a single shortcut.
@@ -130,9 +133,7 @@ This app is designed to pack lots of advanced features, without sacrificing cust
 - App pages save their state properties like scroll position, so when you go back to it, you don't need to scroll the page all the way back to where it was before.
 - and more...
 
-#### FEATURE #19 | COMMUNITY PARTICIPATION
-
-Anyone can join this community, participate in the development of this app, and learn in the process.
+#### FEATURE #20 | WINDOW TRANSPARENCY EFFECTS: is one of the key components of "Infusive design". This effect "infuses" all elements of the app with a customizable, modern, unified look and provides infinite beautiful, unique design customization options.
 
 #### MANY MORE FEATURES ARE COMING
 
