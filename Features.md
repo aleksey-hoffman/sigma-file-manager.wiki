@@ -112,7 +112,9 @@ Built-in archiver allows you to compress files into archives and extract existin
 
 The app updates itself automatically. It will let you decide if and when you want to download and install an update.
 
-#### FEATURE #17 | COMMUNITY PARTICIPATION: unlike closed-sourced apps, you participate in the development of this app (request features, vote each features should be prioritized, participate in discussions, modify code of the app yourself).
+#### FEATURE #17 | COMMUNITY PARTICIPATION: 
+
+Unlike closed-sourced apps, you participate in the development of this app (request features, vote each features should be prioritized, participate in discussions, modify code of the app yourself).
 
 #### FEATURE #18 | QUICK VIEW
 
@@ -133,7 +135,9 @@ The app is designed to pack lots of advanced features, without sacrificing custo
 - App pages save their state properties like scroll position, so when you go back to it, you don't need to scroll the page all the way back to where it was before.
 - and more...
 
-#### FEATURE #20 | WINDOW TRANSPARENCY EFFECTS: is one of the key components of "Infusive design". This effect "infuses" all elements of the app with a customizable, modern, unified look and provides infinite beautiful, unique design customization options.
+#### FEATURE #20 | WINDOW TRANSPARENCY EFFECTS: 
+
+This visual effect is one of the key components of "Infusive design". This effect "infuses" all elements of the app with a customizable, modern, unified look and provides infinite beautiful, unique design customization options.
 
 #### MANY MORE FEATURES ARE COMING
 
