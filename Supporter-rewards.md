@@ -48,7 +48,7 @@ When I have 500 people supporting my work, I will be able to spend more time wor
 
 ## Level-3 supporter| $15
 - Your Github issues will be marked with "supporter 💖" label.
-- Your feature requests and problem reports will have priority level: +2.
+- Your feature requests and problem reports will have priority `level: +2`.
 - Your `NAME`, and `LINK to your profile / website / project page` on the "Supporters" list (main project page).
 - Consequential reward: new features will be added to the app more frequently.
 - The ability to vote and decide which features should be prioritized.
@@ -57,7 +57,7 @@ When I have 500 people supporting my work, I will be able to spend more time wor
 
 ## Level-4 supporter | $35
 - Your Github issues will be marked with "supporter 💖" label.
-- Your feature requests and problem reports will have priority level: +3.
+- Your feature requests and problem reports will have priority `level: +3`.
 - Your `NAME`, `PHOTO`, and `LINK to your profile / website / project page` on the "Supporters" list (main project page).
 - Thanks to you, new features will be added to the app more frequently.
 - The ability to vote and decide which features should be prioritized.
