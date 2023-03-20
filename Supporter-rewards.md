@@ -15,7 +15,7 @@ Consider supporting the developer on Patreon (monthly, with [rewards](https://pa
       <td width="320px">
         <a target="_blank" href="https://patreon.com/sigma_file_manager">
           <img
-            src="./.github/media/patreon_button.png"
+            src="https://raw.githubusercontent.com/aleksey-hoffman/sigma-file-manager/main/.github/media/patreon_button.png"
             width="164px"
             style="box-shadow: 0px 6px 24px rgb(255, 66, 77, 0.2); margin: 16px 0"
           />
@@ -38,8 +38,6 @@ Consider supporting the developer on Patreon (monthly, with [rewards](https://pa
 </table>
 
 When I have 500 people supporting my work, I will be able to spend more time working on my projects, instead of looking for ways to monetize my work.
-
-![supporter-goal-progress](https://user-images.githubusercontent.com/61761672/184556462-803af5f2-3ad6-44fb-be54-4a923d9baf22.png)
 
 # Reward tiers
 
