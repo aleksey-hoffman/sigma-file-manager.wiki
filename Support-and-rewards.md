@@ -1,4 +1,4 @@
-# Support
+## Support
 
 Consider supporting the project on Patreon or via crypto:
 
@@ -37,9 +37,9 @@ Consider supporting the project on Patreon or via crypto:
   </tbody>
 </table>
 
-# Reward tiers
+## Reward tiers
 
-## Level-1 supporter | $3 / month
+### Level-1 supporter | $3 / month
 - Patron-only posts and messages
 - Your Github issues will be marked with "supporter 💖" label
 - Your feature requests and problem reports will have priority level: +1 (it's a great way to get the features you want faster. But it doesn't guarantee implementation).
@@ -48,7 +48,7 @@ Consequential reward: you and everyone else will be getting new features in the 
 - The ability to vote and decide the direction in which the app will evolve, and which features should be prioritized, so it's a good way for you to speed up development of the features that you want
 - Special badge on our Discord - a place to chat with me and other members of the community, learn development, and discuss upcoming changes
 
-## Level-2 supporter | $5 / month
+### Level-2 supporter | $5 / month
 - Patron-only posts and messages
 - Your Github issues will be marked with "supporter 💖" label
 - Your feature requests and problem reports will have priority level: +2 (it's a great way to get the features you want faster. But it doesn't guarantee implementation).
@@ -58,7 +58,7 @@ Consequential reward: you and everyone else will be getting new features in the 
 - Special badge on our Discord - a place to chat with me and other members of the community, learn development, and discuss upcoming changes
 - ⭐ You will get access to the "Learning" channel on our Discord, where I will personally help you (1 hour / week max.) learn how to design, code, and manage complex apps / websites, and help you understand how it all works by answering your questions and giving you tips
 
-## Level-3 supporter| $12 / month
+### Level-3 supporter| $12 / month
 - Patron-only posts and messages
 - Your Github issues will be marked with "supporter 💖" label
 - Your feature requests and problem reports will have priority level: +3 (it's a great way to get the features you want faster. But it doesn't guarantee implementation).
@@ -68,13 +68,15 @@ Consequential reward: you and everyone else will be getting new features in the 
 - Special badge on our Discord - a place to chat with me and other members of the community, learn development, and discuss upcoming changes
 - ⭐ You will get access to the "Learning" channel on our Discord, where I will personally help you (1 hour / week max.) learn how to design, code, and manage complex apps / websites, and help you understand how it all works by answering your questions and giving you tips
 
-## Sponsor | $100 / month
+### Sponsor | $100 / month
+- All rewards from previous (non-sponsor) tier
 - Your PICTURE / LOGO (medium) with the LINK and DESCRIPTION (up to 150 characters) of your website will be displayed on the "Sponsor" section of the main project page on Github (README file). Conditions: only decent, reputable websites
 
-## Special sponsor | $250 / month
+### Special sponsor | $250 / month
+- All rewards from previous (non-sponsor) tier
 - Your PICTURE / LOGO (big) with the LINK and LONG DESCRIPTION (up to 200 characters) of your website will be displayed at the top of the main project page on Github (README file). Conditions: only decent, reputable websites
 
-# ⭐ How to get rewards
+## How to get rewards
 
 If you join me on Patreon, the rewards will be assigned automatically.
 
