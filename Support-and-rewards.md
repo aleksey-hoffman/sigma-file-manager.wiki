@@ -1,6 +1,6 @@
-# Supporters
+# Support
 
-Consider supporting the developer on Patreon (monthly, with [rewards](https://patreon.com/sigma_file_manager)) or via crypto:
+Consider supporting the project on Patreon or via crypto:
 
 <table>
   <thead>
@@ -23,14 +23,6 @@ Consider supporting the developer on Patreon (monthly, with [rewards](https://pa
       </td>
     </tr>
     <tr>
-      <td>Buymeacoffee</td>
-      <td width="320px">
-        <a href="https://www.buymeacoffee.com/alekseyhoffman" target="_blank">
-          <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="164px">
-        </a>
-      </td>
-    </tr>
-    <tr>
       <td>BTC</td>
       <td width="320px">
         <code>bc1qv5ujcuwjsk505qjhd3sptcf3xpvjktqjxj0wrc</code>
@@ -45,46 +37,42 @@ Consider supporting the developer on Patreon (monthly, with [rewards](https://pa
   </tbody>
 </table>
 
-When I have 500 people supporting my work, I will be able to spend more time working on my projects, instead of looking for ways to monetize my work.
-
 # Reward tiers
 
 ## Level-1 supporter | $3 / month
-- Your Github issues will be marked with "supporter 💖" label.
-- Your feature requests and problem reports will have `priority level: +1`.
-- Consequential reward: new features will be added to the app more frequently.
+- Patron-only posts and messages
+- Your Github issues will be marked with "supporter 💖" label
+- Your feature requests and problem reports will have priority level: +1 (it's a great way to get the features you want faster. But it doesn't guarantee implementation).
+- Your NAME with the LINK to your Github profile page will be displayed in the BACKERS.md file
+Consequential reward: you and everyone else will be getting new features in the app more frequently. Your support will make it possible for me to keep working on the app, and keep releasing updates every 1 - 2 weeks instead of every few months
+- The ability to vote and decide the direction in which the app will evolve, and which features should be prioritized, so it's a good way for you to speed up development of the features that you want
+- Special badge on our Discord - a place to chat with me and other members of the community, learn development, and discuss upcoming changes
 
-## Level-2 supporter | $6 / month
-- Your Github issues will be marked with "supporter 💖" label.
-- Your feature requests and problem reports will have `priority level: +2`.
-- Your `NAME`, and the `LINK` to your Github profile page on the "Supporters" list (main project page).
-- Consequential reward: new features will be added to the app more frequently.
-- The ability to vote and decide which features should be prioritized.
-- Access to Discord community
+## Level-2 supporter | $5 / month
+- Patron-only posts and messages
+- Your Github issues will be marked with "supporter 💖" label
+- Your feature requests and problem reports will have priority level: +2 (it's a great way to get the features you want faster. But it doesn't guarantee implementation).
+- Your NAME with the LINK to your Github profile page will be displayed on the "Supporters" section on the main project page on Github (README file).
+- Consequential reward: you and everyone else will be getting new features in the app more frequently. Your support will make it possible for me to keep working on the app, and keep releasing updates every 1 - 2 weeks instead of every few months
+- The ability to vote and decide the direction in which the app will evolve, and which features should be prioritized, so it's a good way for you to speed up development of the features that you want
+- Special badge on our Discord - a place to chat with me and other members of the community, learn development, and discuss upcoming changes
+- ⭐ You will get access to the "Learning" channel on our Discord, where I will personally help you (1 hour / week max.) learn how to design, code, and manage complex apps / websites, and help you understand how it all works by answering your questions and giving you tips
 
-## Level-3 supporter| $15 / month
-- Your Github issues will be marked with "supporter 💖" label.
-- Your feature requests and problem reports will have `priority level: +3`.
-- Your `NAME`, and `LINK to your profile / website / project page` on the "Supporters" list (main project page).
-- Consequential reward: new features will be added to the app more frequently.
-- The ability to vote and decide which features should be prioritized.
-- Access to Discord community
-- Access to "Learning" channel on Discord (learn from me to code)
+## Level-3 supporter| $12 / month
+- Patron-only posts and messages
+- Your Github issues will be marked with "supporter 💖" label
+- Your feature requests and problem reports will have priority level: +3 (it's a great way to get the features you want faster. But it doesn't guarantee implementation).
+- Your NAME and IMAGE (small) with the LINK to your profile / website / project will be displayed on the "Supporters" list on the main project page on Github (README file). Condition: only for personal, decent projects.
+- Consequential reward: you and everyone else will be getting new features in the app more frequently. Your support will make it possible for me to keep working on the app, and keep releasing updates every 1 - 2 weeks instead of every few months
+- The ability to vote and decide the direction in which the app will evolve, and which features should be prioritized, so it's a good way for you to speed up development of the features that you want
+- Special badge on our Discord - a place to chat with me and other members of the community, learn development, and discuss upcoming changes
+- ⭐ You will get access to the "Learning" channel on our Discord, where I will personally help you (1 hour / week max.) learn how to design, code, and manage complex apps / websites, and help you understand how it all works by answering your questions and giving you tips
 
-## Level-4 supporter | $35 / month
-- Your Github issues will be marked with "supporter 💖" label.
-- Your feature requests and problem reports will have `priority level: +4`.
-- Your `NAME`, `PHOTO`, and `LINK to your profile / website / project page` on the "Supporters" list (main project page).
-- Thanks to you, new features will be added to the app more frequently.
-- The ability to vote and decide which features should be prioritized.
-- Access to Discord community
-- Access to "Learning" channel on Discord (learn from me to code)  
+## Sponsor | $100 / month
+- Your PICTURE / LOGO (medium) with the LINK and DESCRIPTION (up to 150 characters) of your website will be displayed on the "Sponsor" section of the main project page on Github (README file). Conditions: only decent, reputable websites
 
-## Level-1 sponsor | $200 / month
-- Your `PICTURE / LOGO (medium)` with the `LINK to your website and a SHORT DESCRIPTION (~40 characters)` will be displayed on the "Level-1 sponsor" list on - the following project's Github pages: BACKERS.md, README.md (main page). Conditions: only decent, reputable websites.
-
-## Special sponsor | $350 / month
-- Your `PICTURE / LOGO (big)` with the `LINK and DESCRIPTION (~120 characters) of your website` will be displayed on the following project's Github pages: BACKERS.md, README.md (main page, "Level-2 sponsor" list). Conditions: only decent, reputable websites
+## Special sponsor | $250 / month
+- Your PICTURE / LOGO (big) with the LINK and LONG DESCRIPTION (up to 200 characters) of your website will be displayed at the top of the main project page on Github (README file). Conditions: only decent, reputable websites
 
 # ⭐ How to get rewards
 
