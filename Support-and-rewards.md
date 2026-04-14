@@ -36,7 +36,7 @@ Consider supporting the project on Patreon or via crypto:
     </tr>
   </tbody>
 </table>
-T
+
 ## How to get rewards
 
 If you join me on Patreon, the rewards will be assigned automatically.
